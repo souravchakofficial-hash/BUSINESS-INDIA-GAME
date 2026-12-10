@@ -1,0 +1,23 @@
+import React from 'react';
+
+function App() {
+  return (
+    <div
+      style={{
+        display: 'flex',
+        justifyContent: 'center',
+        alignItems: 'center',
+        minHeight: '100vh',
+        backgroundColor: '#000',
+      }}
+    >
+      <img
+        src="/BUSINESS BOARD.jpg"
+        alt="Business Board"
+        style={{ width: '100%', maxWidth: '800px', height: 'auto' }}
+      />
+    </div>
+  );
+}
+
+export default App;
