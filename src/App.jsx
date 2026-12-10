@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ref, set, get, onValue, update } from 'firebase/database';
-import { db } from './firebase';
+import { db } from './firebase.js';
 import {
   BOARD_TILES,
   CHANCE_CARDS,
